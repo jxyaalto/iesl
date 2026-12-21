@@ -1,0 +1,12 @@
+{
+  "interpreter": "https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.mjs",
+  "packages": ["numpy"],
+  "sync_main_only": true,
+  "files": {
+    "./plant.py": "./plant.py",
+    "./dqn_numpy.py": "./dqn_numpy.py",
+    "./sac_numpy.py": "./sac_numpy.py",
+    "./browser_api.py": "./browser_api.py",
+    "./assets/nominal_day.npy": "./assets/nominal_day.npy"
+  }
+}
