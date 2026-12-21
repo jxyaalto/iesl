@@ -1,0 +1,10 @@
+{
+  "author": "Xueyong Jia",
+  "base_day": "2024-05-21",
+  "timezone": "Europe/Helsinki UTC+3",
+  "description": "Finnish profiles previously scaled to load/wind/solar daily peaks 8/8/2 kW. Solar source was a forecast profile, not a forecasting task.",
+  "data_sources": [
+    "Elering/Nord Pool FI price",
+    "Fingrid datasets 124, 75, 247; CC BY 4.0"
+  ]
+}
